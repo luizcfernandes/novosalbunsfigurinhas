@@ -247,7 +247,7 @@
       "totalDeCromos": 5,
       "totalDeCromosPorPagina": 5,
       "intervaloValorInicial": 0,
-      "ehContinuacaoDeSecao": true
+      "ehContinuacaoDeSecao": false
     }  
   ]
 }
