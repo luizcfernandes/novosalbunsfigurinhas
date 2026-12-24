@@ -1,1 +1,253 @@
-[]
+{
+  "secoes": [
+    {
+      "nome": "Intro",
+      "prefixo": "",
+      "totalDeCromos": 2,
+      "totalDeCromosPorPagina": 2,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": false
+      
+    },
+    {
+      "nome": "Golden Ballers",
+      "prefixo": "",
+      "totalDeCromos": 12,
+      "totalDeCromosPorPagina": 6,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "The Walls",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Reflex Kings",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Numb3ers",
+      "prefixo": "",
+      "totalDeCromos": 15,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Enforcers",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Powerhouse",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Shot Callers",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Double Trouble",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Flying Full-Backs",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Wall of Legends",
+      "prefixo": "",
+      "totalDeCromos": 15,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Rookies",
+      "prefixo": "",
+      "totalDeCromos": 15,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Playmakers",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Shields",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Full Throttle",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Game Changers",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Creators",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Magicians",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Football's Golden Elite",
+      "prefixo": "",
+      "totalDeCromos": 20,
+      "totalDeCromosPorPagina": 10,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Laser Sharp",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Showmen",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Danger Zone",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Perfect Ten",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Poachers",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Breakthrough",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "On Target",
+      "prefixo": "",
+      "totalDeCromos": 18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Goal Hunters",
+      "prefixo": "",
+      "totalDeCromos":18,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Record Makers",
+      "prefixo": "",
+      "totalDeCromos": 12,
+      "totalDeCromosPorPagina": 6,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Iconic Moments",
+      "prefixo": "",
+      "totalDeCromos": 12,
+      "totalDeCromosPorPagina": 6,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Showtime",
+      "prefixo": "",
+      "totalDeCromos": 15,
+      "totalDeCromosPorPagina": 9,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    },
+    {
+      "nome": "Momentum",
+      "prefixo": "M",
+      "totalDeCromos": 5,
+      "totalDeCromosPorPagina": 5,
+      "intervaloValorInicial": 0,
+      "ehContinuacaoDeSecao": true
+    }  
+  ]
+}
